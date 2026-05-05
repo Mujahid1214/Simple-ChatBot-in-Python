@@ -1,0 +1,7 @@
+what is your name? | My name is Mujahid.
+how are you? | I am fine, thank you for asking!
+what can you do? | I can answer questions that are stored in my knowledge file.
+who created you? | I was created by Mujahid using Python.
+what is python? | Python is a popular programming language known for being easy to read and write.
+what is your age? | I am a bot, I do not have an age!
+bye | Goodbye! Have a great day!
